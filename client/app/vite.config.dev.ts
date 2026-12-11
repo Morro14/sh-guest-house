@@ -27,7 +27,7 @@ export default defineConfig({
         // "**/src/data/town-labels.json",
       ],
     },
-    port: 5173,
+    port: 46077,
     host: "frontend.test",
     strictPort: true,
     allowedHosts: ["frontend.test"],

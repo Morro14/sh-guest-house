@@ -57,12 +57,13 @@ else:
         "0.0.0.0",
         "127.0.0.1",
         "backend.test",
-        "192.168.11.53",
+        "192.168.11.65",
     ]
 CORS_ALLOW_CREDENTIALS = True
 CORS_ALLOWED_ORIGINS = [
     "https://gh-demo-tr9j.onrender.com",
-    "http://192.168.11.53:5173",
+    "http://192.168.11.65:46077",
+    "http://frontend.test:46077",
     "http://localhost:5173",
 ]
 CORS_ALLOW_HEADERS = list(default_headers) + [
