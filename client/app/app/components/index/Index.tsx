@@ -17,6 +17,7 @@ import OpenMap from "~/components/index/map/OpenMap";
 import { MAP_OPTIONS } from "~/components/index/map/utils";
 import { useEffect } from "react";
 import { useSearchParams } from "react-router";
+import Hero from "~/components/index/Hero";
 
 export default function Index() {
   const { t, i18n } = useTranslation();
@@ -39,10 +40,8 @@ export default function Index() {
   return (
     <div className="flex grow flex-col items-stretch text-text-main bg-bg min-h-screen">
       <div className="flex flex-col items-center md:gap-8 gap-6">
-        <div className="flex flex-col items-center">
-          <h1 className="mt-11 mb-3 tracking-wide">{t("index-title")}</h1>
-          <h2 className="mb-0!">{t("Some subtitle")}</h2>
-        </div>
+        <Hero></Hero>
+        <NavHorizontal></NavHorizontal>
         <NavContextProvider>
           <CarouselGridContextProvider>
             <CarouselGrid name="index"></CarouselGrid>
@@ -52,10 +51,7 @@ export default function Index() {
       </div>
       <div className="flex flex-col items-center gap-15">
         <div className="index-container-1 relative flex flex-col items-center gap-8">
-          <div className="mt-8 w-full space-y-3">
-            <NavHorizontal></NavHorizontal>
-            {/* {line} */}
-          </div>
+          <div className="mt-8 w-full space-y-3">{/* {line} */}</div>
           <div className="w-8 h-8 md:mt-4 md:mb-2">
             <img src={eternity} />
           </div>

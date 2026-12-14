@@ -12,6 +12,7 @@ import BookingPanelButton from "./BookingPanelButton.tsx";
 import { genGuestOptions } from "~/components/formComponents/utils.tsx";
 
 export default function BookingPanel() {
+  /* sticky panel on index page containing booking form */
   const today = dayjs();
   const minDate = today.hour() < 4 ? today.subtract(1, "day") : today;
   const [date, setDate] = useState(today);

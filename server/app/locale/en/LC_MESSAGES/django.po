@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 18:53+0000\n"
+"POT-Creation-Date: 2026-12-14 19:28+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: app/settings.py:191
+#: app/settings.py:200
 msgid "English"
 msgstr "English"
 
-#: app/settings.py:191
+#: app/settings.py:200
 msgid "Russian"
 msgstr "Russian"
 
@@ -42,64 +42,64 @@ msgid "Passwords don't match"
 msgstr "Passwords don't match"
 
 #: auth_app/models.py:12
-#: site_content/front_translations/en/frontend_translations.py:37
-#: site_content/front_translations/ru/frontend_translations.py:41
+#: site_content/front_translations/en/frontend_translations.py:38
+#: site_content/front_translations/ru/frontend_translations.py:44
 msgid "Email"
 msgstr "Email"
 
-#: demo/admin.py:65 main/admin.py:73 main/admin.py:148
+#: demo/admin.py:66 main/admin.py:73 main/admin.py:148
 msgid "Reservation is already confirmed."
 msgstr "Reservation is already confirmed."
 
-#: demo/admin.py:73 main/admin.py:81 main/admin.py:156
+#: demo/admin.py:74 main/admin.py:81 main/admin.py:156
 msgid "Reservation is not validated yet."
 msgstr "Reservation is not validated yet."
 
-#: demo/admin.py:83
+#: demo/admin.py:84
 msgid "Reservation confirmed and email notification sent."
 msgstr "Reservation confirmed and email notification sent."
 
-#: demo/models.py:38 site_content/models.py:155
+#: demo/models.py:38 site_content/models.py:196
 msgid "wide photo"
 msgstr "wide photo"
 
-#: demo/models.py:39 site_content/models.py:156
+#: demo/models.py:39 site_content/models.py:197
 msgid "wide photos"
 msgstr "wide photos"
 
-#: demo/models.py:48 site_content/models.py:175
+#: demo/models.py:48 site_content/models.py:216
 msgid "Wide"
 msgstr "Wide"
 
-#: demo/models.py:49 site_content/models.py:176
+#: demo/models.py:49 site_content/models.py:217
 msgid "Album medium"
 msgstr "Album medium"
 
-#: demo/models.py:50 site_content/models.py:177
+#: demo/models.py:50 site_content/models.py:218
 msgid "Protrait medium"
 msgstr "Portrait medium"
 
-#: demo/models.py:51 site_content/models.py:178
+#: demo/models.py:51 site_content/models.py:219
 msgid "Album small"
 msgstr "Album small"
 
-#: demo/models.py:59 site_content/models.py:186
+#: demo/models.py:59 site_content/models.py:227
 msgid "Which frame format this image is for inside the mosaic image grid"
 msgstr "Which frame format this image is for inside the mosaic image grid"
 
-#: demo/models.py:74 site_content/models.py:201
+#: demo/models.py:74 site_content/models.py:242
 msgid "grid image"
 msgstr "grid image"
 
-#: demo/models.py:75 site_content/models.py:202
+#: demo/models.py:75 site_content/models.py:243
 msgid "grid images"
 msgstr "grid images"
 
-#: demo/models.py:87 site_content/models.py:226
+#: demo/models.py:87 site_content/models.py:266
 msgid "room image"
 msgstr "room image"
 
-#: demo/models.py:88 site_content/models.py:227
+#: demo/models.py:88 site_content/models.py:267
 msgid "room images"
 msgstr "room images"
 
@@ -119,15 +119,15 @@ msgstr "adult spaces reserved"
 msgid "children places reserved"
 msgstr "children spaces reserved"
 
-#: demo/models.py:135 site_content/models.py:267 site_content/models.py:286
+#: demo/models.py:135 site_content/models.py:307 site_content/models.py:326
 msgid "place"
 msgstr "place"
 
-#: demo/models.py:139 site_content/models.py:290
+#: demo/models.py:139 site_content/models.py:330
 msgid "place image"
 msgstr "place image"
 
-#: demo/models.py:140 site_content/models.py:291
+#: demo/models.py:140 site_content/models.py:331
 msgid "place images"
 msgstr "place images"
 
@@ -265,18 +265,18 @@ msgid "created at"
 msgstr "created at"
 
 #: main/models.py:62
-#: site_content/front_translations/en/frontend_translations.py:42
-#: site_content/front_translations/ru/frontend_translations.py:48
+#: site_content/front_translations/en/frontend_translations.py:43
+#: site_content/front_translations/ru/frontend_translations.py:51
 #: templates/emails/on_res_validate.html:15
 #: templates/emails/reservation_message.html:14
 msgid "Guest name"
 msgstr "Guest name"
 
-#: main/models.py:141 site_content/models.py:245
+#: main/models.py:141 site_content/models.py:285
 msgid "slug"
 msgstr "slug"
 
-#: main/models.py:142 site_content/models.py:246
+#: main/models.py:142 site_content/models.py:286
 msgid "unique name (lower case without spaces)"
 msgstr "unique name (lowercase without spaces)"
 
@@ -427,277 +427,285 @@ msgid "children"
 msgstr "children"
 
 #: site_content/front_translations/en/frontend_translations.py:21
-#: site_content/front_translations/ru/frontend_translations.py:24
-msgid "children_genetive"
-msgstr "children"
+#, fuzzy
+#| msgid "children"
+msgid "children_one"
+msgstr "child"
 
 #: site_content/front_translations/en/frontend_translations.py:22
-#: site_content/front_translations/ru/frontend_translations.py:25
+#: site_content/front_translations/ru/frontend_translations.py:26
+#, fuzzy
+#| msgid "childrenWithCount_other"
+msgid "children_other"
+msgstr "children"
+
+#: site_content/front_translations/en/frontend_translations.py:23
+#: site_content/front_translations/ru/frontend_translations.py:28
 #, fuzzy
 #| msgid "childrenWithCount_one"
 msgid "childrenWithCount"
 msgstr "{{count}} child"
 
-#: site_content/front_translations/en/frontend_translations.py:23
-#: site_content/front_translations/ru/frontend_translations.py:26
+#: site_content/front_translations/en/frontend_translations.py:24
+#: site_content/front_translations/ru/frontend_translations.py:29
 msgid "childrenWithCount_one"
 msgstr "{{count}} child"
 
-#: site_content/front_translations/en/frontend_translations.py:24
-#: site_content/front_translations/ru/frontend_translations.py:29
+#: site_content/front_translations/en/frontend_translations.py:25
+#: site_content/front_translations/ru/frontend_translations.py:32
 msgid "childrenWithCount_other"
 msgstr "{{count}} children"
 
-#: site_content/front_translations/en/frontend_translations.py:25
-#: site_content/front_translations/ru/frontend_translations.py:30
+#: site_content/front_translations/en/frontend_translations.py:26
+#: site_content/front_translations/ru/frontend_translations.py:33
 msgid "close"
 msgstr "close"
 
-#: site_content/front_translations/en/frontend_translations.py:26
-#: site_content/front_translations/ru/frontend_translations.py:31
+#: site_content/front_translations/en/frontend_translations.py:27
+#: site_content/front_translations/ru/frontend_translations.py:34
 msgid "confirm"
 msgstr "confirm"
 
-#: site_content/front_translations/en/frontend_translations.py:27
-#: site_content/front_translations/ru/frontend_translations.py:32
+#: site_content/front_translations/en/frontend_translations.py:28
+#: site_content/front_translations/ru/frontend_translations.py:35
 msgid "Contact"
 msgstr "Contact"
 
-#: site_content/front_translations/en/frontend_translations.py:28
-#: site_content/front_translations/ru/frontend_translations.py:33
+#: site_content/front_translations/en/frontend_translations.py:29
+#: site_content/front_translations/ru/frontend_translations.py:36
 msgid "Contacts"
 msgstr "Contacts"
 
-#: site_content/front_translations/en/frontend_translations.py:29
-#: site_content/front_translations/ru/frontend_translations.py:34
+#: site_content/front_translations/en/frontend_translations.py:30
+#: site_content/front_translations/ru/frontend_translations.py:37
 msgid "continue"
 msgstr "continue"
 
-#: site_content/front_translations/en/frontend_translations.py:30
-#: site_content/front_translations/ru/frontend_translations.py:35
+#: site_content/front_translations/en/frontend_translations.py:31
+#: site_content/front_translations/ru/frontend_translations.py:38
 msgid "Continue"
 msgstr "Continue"
 
-#: site_content/front_translations/en/frontend_translations.py:31
-#: site_content/front_translations/ru/frontend_translations.py:36
+#: site_content/front_translations/en/frontend_translations.py:32
+#: site_content/front_translations/ru/frontend_translations.py:39
 msgid "create_reservation"
 msgstr "Create reservation:"
 
-#: site_content/front_translations/en/frontend_translations.py:32
-#: site_content/front_translations/ru/frontend_translations.py:37
+#: site_content/front_translations/en/frontend_translations.py:33
+#: site_content/front_translations/ru/frontend_translations.py:40
 msgid "date"
 msgstr "date"
 
-#: site_content/front_translations/en/frontend_translations.py:33
-#: site_content/front_translations/ru/frontend_translations.py:38
+#: site_content/front_translations/en/frontend_translations.py:34
+#: site_content/front_translations/ru/frontend_translations.py:41
 msgid "Dirt road"
 msgstr "Dirt road"
 
-#: site_content/front_translations/en/frontend_translations.py:34
-#: site_content/front_translations/ru/frontend_translations.py:39
+#: site_content/front_translations/en/frontend_translations.py:35
+#: site_content/front_translations/ru/frontend_translations.py:42
 msgid "Dirt road (off-road car required)"
 msgstr "Dirt road (off-road car required)"
 
-#: site_content/front_translations/en/frontend_translations.py:35
-#: site_content/front_translations/ru/frontend_translations.py:40
+#: site_content/front_translations/en/frontend_translations.py:36
+#: site_content/front_translations/ru/frontend_translations.py:43
 msgid "edit reservation"
 msgstr "edit reservation"
 
-#: site_content/front_translations/en/frontend_translations.py:36
+#: site_content/front_translations/en/frontend_translations.py:37
 #: site_content/front_translations/ru/frontend_translations.py:17
-#: site_content/models.py:304
+#: site_content/models.py:344
 msgid "reviews"
 msgstr "reviews"
 
-#: site_content/front_translations/en/frontend_translations.py:38
-#: site_content/front_translations/ru/frontend_translations.py:42
+#: site_content/front_translations/en/frontend_translations.py:39
+#: site_content/front_translations/ru/frontend_translations.py:45
 msgid "For {{count}} night_one"
 msgstr "For {{count}} night"
 
-#: site_content/front_translations/en/frontend_translations.py:39
-#: site_content/front_translations/ru/frontend_translations.py:45
+#: site_content/front_translations/en/frontend_translations.py:40
+#: site_content/front_translations/ru/frontend_translations.py:48
 msgid "For {{count}} night_other"
 msgstr "For {{count}} nights"
 
-#: site_content/front_translations/en/frontend_translations.py:40
-#: site_content/front_translations/ru/frontend_translations.py:46
+#: site_content/front_translations/en/frontend_translations.py:41
+#: site_content/front_translations/ru/frontend_translations.py:49
 #, fuzzy
 #| msgid "Shuttle from Yeghegnadzor"
 msgid "From Vernashen to Yeghegnadzor"
 msgstr "Shuttle from Yeghegnadzor"
 
-#: site_content/front_translations/en/frontend_translations.py:41
-#: site_content/front_translations/ru/frontend_translations.py:47
+#: site_content/front_translations/en/frontend_translations.py:42
+#: site_content/front_translations/ru/frontend_translations.py:50
 msgid "From Yeghegnadzor to Vernashen"
 msgstr ""
 
-#: site_content/front_translations/en/frontend_translations.py:43
-#: site_content/front_translations/ru/frontend_translations.py:49
+#: site_content/front_translations/en/frontend_translations.py:44
+#: site_content/front_translations/ru/frontend_translations.py:52
 msgid "guests"
 msgstr "guests"
 
-#: site_content/front_translations/en/frontend_translations.py:44
-#: site_content/front_translations/ru/frontend_translations.py:50
+#: site_content/front_translations/en/frontend_translations.py:45
+#: site_content/front_translations/ru/frontend_translations.py:53
 #: templates/emails/on_res_validate.html:30
 #: templates/emails/reservation_message.html:29
 msgid "Guests"
 msgstr "Guests"
 
-#: site_content/front_translations/en/frontend_translations.py:45
-#: site_content/front_translations/ru/frontend_translations.py:51
+#: site_content/front_translations/en/frontend_translations.py:46
+#: site_content/front_translations/ru/frontend_translations.py:54
 msgid "Hiking trail"
 msgstr "Hiking trail"
 
-#: site_content/front_translations/en/frontend_translations.py:46
-#: site_content/front_translations/ru/frontend_translations.py:52
+#: site_content/front_translations/en/frontend_translations.py:47
+#: site_content/front_translations/ru/frontend_translations.py:55
 msgid "index-title"
 msgstr "Shushan guest house"
 
-#: site_content/front_translations/en/frontend_translations.py:47
-#: site_content/front_translations/ru/frontend_translations.py:53
+#: site_content/front_translations/en/frontend_translations.py:48
+#: site_content/front_translations/ru/frontend_translations.py:56
 msgid "km_distance_one"
 msgstr "{{count}} km"
 
-#: site_content/front_translations/en/frontend_translations.py:48
-#: site_content/front_translations/ru/frontend_translations.py:56
+#: site_content/front_translations/en/frontend_translations.py:49
+#: site_content/front_translations/ru/frontend_translations.py:59
 msgid "km_distance_other"
 msgstr "{{count}} km"
 
-#: site_content/front_translations/en/frontend_translations.py:49
-#: site_content/front_translations/ru/frontend_translations.py:57
+#: site_content/front_translations/en/frontend_translations.py:50
+#: site_content/front_translations/ru/frontend_translations.py:60
 msgid "loading..."
 msgstr "loading"
 
-#: site_content/front_translations/en/frontend_translations.py:50
-#: site_content/front_translations/ru/frontend_translations.py:58
+#: site_content/front_translations/en/frontend_translations.py:51
+#: site_content/front_translations/ru/frontend_translations.py:61
 msgid "Loading..."
 msgstr "Loading"
 
-#: site_content/front_translations/en/frontend_translations.py:51
-#: site_content/front_translations/ru/frontend_translations.py:59
+#: site_content/front_translations/en/frontend_translations.py:52
+#: site_content/front_translations/ru/frontend_translations.py:62
 msgid "Location"
 msgstr "Location"
 
-#: site_content/front_translations/en/frontend_translations.py:52
-#: site_content/front_translations/ru/frontend_translations.py:60
+#: site_content/front_translations/en/frontend_translations.py:53
+#: site_content/front_translations/ru/frontend_translations.py:63
 msgid "location link"
 msgstr "location link"
 
-#: site_content/front_translations/en/frontend_translations.py:53
-#: site_content/front_translations/ru/frontend_translations.py:61
+#: site_content/front_translations/en/frontend_translations.py:54
+#: site_content/front_translations/ru/frontend_translations.py:64
 msgid "Main page"
 msgstr ""
 
-#: site_content/front_translations/en/frontend_translations.py:54
-#: site_content/front_translations/ru/frontend_translations.py:62
+#: site_content/front_translations/en/frontend_translations.py:55
+#: site_content/front_translations/ru/frontend_translations.py:65
 msgid "Maximum nights: 30"
 msgstr "Maximum nights: 30"
 
-#: site_content/front_translations/en/frontend_translations.py:55
-#: site_content/front_translations/ru/frontend_translations.py:63
+#: site_content/front_translations/en/frontend_translations.py:56
+#: site_content/front_translations/ru/frontend_translations.py:66
 #: templates/emails/on_res_validate.html:63
 #: templates/emails/reservation_message.html:62
 msgid "Message"
 msgstr "Message"
 
-#: site_content/front_translations/en/frontend_translations.py:56
-#: site_content/front_translations/ru/frontend_translations.py:64
+#: site_content/front_translations/en/frontend_translations.py:57
+#: site_content/front_translations/ru/frontend_translations.py:67
 #, fuzzy
 #| msgid "Maximum nights: 30"
 msgid "Minimum nights: 1"
 msgstr "Maximum nights: 30"
 
-#: site_content/front_translations/en/frontend_translations.py:57
-#: site_content/front_translations/ru/frontend_translations.py:65
+#: site_content/front_translations/en/frontend_translations.py:58
+#: site_content/front_translations/ru/frontend_translations.py:68
 msgid "More rooms..."
 msgstr "More rooms..."
 
-#: site_content/front_translations/en/frontend_translations.py:58
-#: site_content/front_translations/ru/frontend_translations.py:66
+#: site_content/front_translations/en/frontend_translations.py:59
+#: site_content/front_translations/ru/frontend_translations.py:69
 msgid "Mountainous terrain"
 msgstr "Mountainous terrain"
 
-#: site_content/front_translations/en/frontend_translations.py:59
-#: site_content/front_translations/ru/frontend_translations.py:67
+#: site_content/front_translations/en/frontend_translations.py:60
+#: site_content/front_translations/ru/frontend_translations.py:70
 msgid "next"
 msgstr "next"
 
-#: site_content/front_translations/en/frontend_translations.py:60
-#: site_content/front_translations/ru/frontend_translations.py:68
+#: site_content/front_translations/en/frontend_translations.py:61
+#: site_content/front_translations/ru/frontend_translations.py:71
 msgid "Nights"
 msgstr "Nights"
 
-#: site_content/front_translations/en/frontend_translations.py:61
-#: site_content/front_translations/ru/frontend_translations.py:69
+#: site_content/front_translations/en/frontend_translations.py:62
+#: site_content/front_translations/ru/frontend_translations.py:72
 #, fuzzy
 #| msgid "Nights must be a number."
 msgid "Nights must be a positive number."
 msgstr "Nights must be a number."
 
-#: site_content/front_translations/en/frontend_translations.py:62
-#: site_content/front_translations/ru/frontend_translations.py:70
+#: site_content/front_translations/en/frontend_translations.py:63
+#: site_content/front_translations/ru/frontend_translations.py:73
 #, fuzzy
 #| msgid "adults_genetive"
 msgid "Nights_genetive"
 msgstr "adults"
 
-#: site_content/front_translations/en/frontend_translations.py:63
-#: site_content/front_translations/ru/frontend_translations.py:71
+#: site_content/front_translations/en/frontend_translations.py:64
+#: site_content/front_translations/ru/frontend_translations.py:74
 msgid "Nights_one"
 msgstr "night"
 
-#: site_content/front_translations/en/frontend_translations.py:64
-#: site_content/front_translations/ru/frontend_translations.py:74
+#: site_content/front_translations/en/frontend_translations.py:65
+#: site_content/front_translations/ru/frontend_translations.py:77
 msgid "Nights_other"
 msgstr "nights"
 
-#: site_content/front_translations/en/frontend_translations.py:65
-#: site_content/front_translations/ru/frontend_translations.py:75
+#: site_content/front_translations/en/frontend_translations.py:66
+#: site_content/front_translations/ru/frontend_translations.py:78
 msgid "No available rooms for these dates. Please check another date."
 msgstr "No available rooms for these dates. Please check another date."
 
-#: site_content/front_translations/en/frontend_translations.py:66
-#: site_content/front_translations/ru/frontend_translations.py:76
+#: site_content/front_translations/en/frontend_translations.py:67
+#: site_content/front_translations/ru/frontend_translations.py:79
 msgid "No data"
 msgstr "No data"
 
-#: site_content/front_translations/en/frontend_translations.py:67
-#: site_content/front_translations/ru/frontend_translations.py:77
+#: site_content/front_translations/en/frontend_translations.py:68
+#: site_content/front_translations/ru/frontend_translations.py:80
 msgid "Normal road"
 msgstr "Normal road"
 
-#: site_content/front_translations/en/frontend_translations.py:68
-#: site_content/front_translations/ru/frontend_translations.py:78
+#: site_content/front_translations/en/frontend_translations.py:69
+#: site_content/front_translations/ru/frontend_translations.py:81
 msgid "Number of guests"
 msgstr "Number of guests"
 
-#: site_content/front_translations/en/frontend_translations.py:69
-#: site_content/front_translations/ru/frontend_translations.py:79
+#: site_content/front_translations/en/frontend_translations.py:70
+#: site_content/front_translations/ru/frontend_translations.py:82
 msgid "Open a written guide"
 msgstr "Open a written guide"
 
-#: site_content/front_translations/en/frontend_translations.py:70
-#: site_content/front_translations/ru/frontend_translations.py:80
+#: site_content/front_translations/en/frontend_translations.py:71
+#: site_content/front_translations/ru/frontend_translations.py:83
 msgid "Open in Google Maps"
 msgstr "Open in Google Maps"
 
-#: site_content/front_translations/en/frontend_translations.py:71
-#: site_content/front_translations/ru/frontend_translations.py:81
+#: site_content/front_translations/en/frontend_translations.py:72
+#: site_content/front_translations/ru/frontend_translations.py:84
 msgid "Open map"
 msgstr ""
 
-#: site_content/front_translations/en/frontend_translations.py:72
-#: site_content/front_translations/ru/frontend_translations.py:82
+#: site_content/front_translations/en/frontend_translations.py:73
+#: site_content/front_translations/ru/frontend_translations.py:85
 msgid "Please enter correct date."
 msgstr "Please enter a valid date."
 
-#: site_content/front_translations/en/frontend_translations.py:73
-#: site_content/front_translations/ru/frontend_translations.py:83
+#: site_content/front_translations/en/frontend_translations.py:74
+#: site_content/front_translations/ru/frontend_translations.py:86
 msgid "Please enter the arival date."
 msgstr "Please enter the arrival date."
 
-#: site_content/front_translations/en/frontend_translations.py:74
-#: site_content/front_translations/ru/frontend_translations.py:84
+#: site_content/front_translations/en/frontend_translations.py:76
+#: site_content/front_translations/ru/frontend_translations.py:88
 msgid ""
 "Please let us know the time of your arrival and any additional information "
 "related to your stay."
@@ -705,195 +713,195 @@ msgstr ""
 "Please let us know the time of your arrival and any additional information "
 "related to your stay."
 
-#: site_content/front_translations/en/frontend_translations.py:75
-#: site_content/front_translations/ru/frontend_translations.py:85
+#: site_content/front_translations/en/frontend_translations.py:78
+#: site_content/front_translations/ru/frontend_translations.py:90
 msgid "Please, provide your contact information to submit booking request"
 msgstr "Please provide your contact information to submit the booking request."
 
-#: site_content/front_translations/en/frontend_translations.py:76
-#: site_content/front_translations/ru/frontend_translations.py:86
+#: site_content/front_translations/en/frontend_translations.py:79
+#: site_content/front_translations/ru/frontend_translations.py:91
 msgid "Point of interest"
 msgstr "Point of interest"
 
-#: site_content/front_translations/en/frontend_translations.py:77
-#: site_content/front_translations/ru/frontend_translations.py:87
+#: site_content/front_translations/en/frontend_translations.py:80
+#: site_content/front_translations/ru/frontend_translations.py:92
 msgid "Points of interest"
 msgstr "Points of interest"
 
-#: site_content/front_translations/en/frontend_translations.py:78
-#: site_content/front_translations/ru/frontend_translations.py:88
+#: site_content/front_translations/en/frontend_translations.py:81
+#: site_content/front_translations/ru/frontend_translations.py:93
 msgid "Points of interest in the province"
 msgstr "Points of interest in the province"
 
-#: site_content/front_translations/en/frontend_translations.py:79
-#: site_content/front_translations/ru/frontend_translations.py:89
+#: site_content/front_translations/en/frontend_translations.py:82
+#: site_content/front_translations/ru/frontend_translations.py:94
 msgid "Points of interest in Vayots Dzor"
 msgstr "Points of interest in the province"
 
-#: site_content/front_translations/en/frontend_translations.py:80
-#: site_content/front_translations/ru/frontend_translations.py:90
+#: site_content/front_translations/en/frontend_translations.py:83
+#: site_content/front_translations/ru/frontend_translations.py:95
 msgid "prev"
 msgstr "prev"
 
-#: site_content/front_translations/en/frontend_translations.py:81
-#: site_content/front_translations/ru/frontend_translations.py:91
+#: site_content/front_translations/en/frontend_translations.py:84
+#: site_content/front_translations/ru/frontend_translations.py:96
 msgid "Republican road"
 msgstr "Republican road"
 
-#: site_content/front_translations/en/frontend_translations.py:82
-#: site_content/front_translations/ru/frontend_translations.py:92
+#: site_content/front_translations/en/frontend_translations.py:85
+#: site_content/front_translations/ru/frontend_translations.py:97
 msgid "reset"
 msgstr "reset"
 
-#: site_content/front_translations/en/frontend_translations.py:83
-#: site_content/front_translations/ru/frontend_translations.py:93
+#: site_content/front_translations/en/frontend_translations.py:86
+#: site_content/front_translations/ru/frontend_translations.py:98
 msgid "River"
 msgstr "River"
 
-#: site_content/front_translations/en/frontend_translations.py:84
-#: site_content/front_translations/ru/frontend_translations.py:94
+#: site_content/front_translations/en/frontend_translations.py:87
+#: site_content/front_translations/ru/frontend_translations.py:99
 msgid "rooms"
 msgstr "rooms"
 
-#: site_content/front_translations/en/frontend_translations.py:85
-#: site_content/front_translations/ru/frontend_translations.py:95
+#: site_content/front_translations/en/frontend_translations.py:88
+#: site_content/front_translations/ru/frontend_translations.py:100
 msgid "Select number of guests"
 msgstr "Select number of guests"
 
-#: site_content/front_translations/en/frontend_translations.py:86
-#: site_content/front_translations/ru/frontend_translations.py:97
+#: site_content/front_translations/en/frontend_translations.py:89
+#: site_content/front_translations/ru/frontend_translations.py:102
 msgid "select-more-rooms-for-n-guests_one"
 msgstr "Select more rooms to accommodate {{count}} guest"
 
-#: site_content/front_translations/en/frontend_translations.py:87
-#: site_content/front_translations/ru/frontend_translations.py:100
+#: site_content/front_translations/en/frontend_translations.py:90
+#: site_content/front_translations/ru/frontend_translations.py:105
 msgid "select-more-rooms-for-n-guests_other"
 msgstr "Select more rooms to accommodate {{count}} guests"
 
-#: site_content/front_translations/en/frontend_translations.py:88
-#: site_content/front_translations/ru/frontend_translations.py:96
+#: site_content/front_translations/en/frontend_translations.py:91
+#: site_content/front_translations/ru/frontend_translations.py:101
 msgid "Selected"
 msgstr "Selected"
 
-#: site_content/front_translations/en/frontend_translations.py:89
-#: site_content/front_translations/ru/frontend_translations.py:101
+#: site_content/front_translations/en/frontend_translations.py:92
+#: site_content/front_translations/ru/frontend_translations.py:106
 msgid "Show available rooms"
 msgstr "Show available rooms"
 
-#: site_content/front_translations/en/frontend_translations.py:90
-#: site_content/front_translations/ru/frontend_translations.py:102
+#: site_content/front_translations/en/frontend_translations.py:93
+#: site_content/front_translations/ru/frontend_translations.py:107
 msgid "Show less images"
 msgstr "Show fewer images"
 
-#: site_content/front_translations/en/frontend_translations.py:91
-#: site_content/front_translations/ru/frontend_translations.py:103
+#: site_content/front_translations/en/frontend_translations.py:94
+#: site_content/front_translations/ru/frontend_translations.py:108
 msgid "Show less rooms"
 msgstr "Show fewer rooms"
 
-#: site_content/front_translations/en/frontend_translations.py:92
-#: site_content/front_translations/ru/frontend_translations.py:104
+#: site_content/front_translations/en/frontend_translations.py:95
+#: site_content/front_translations/ru/frontend_translations.py:109
 msgid "Show more images"
 msgstr "Show more images"
 
-#: site_content/front_translations/en/frontend_translations.py:93
-#: site_content/front_translations/ru/frontend_translations.py:105
+#: site_content/front_translations/en/frontend_translations.py:96
+#: site_content/front_translations/ru/frontend_translations.py:110
 msgid "Shushan guest-house"
 msgstr "Shushan guest house"
 
-#: site_content/front_translations/en/frontend_translations.py:94
-#: site_content/front_translations/ru/frontend_translations.py:106
+#: site_content/front_translations/en/frontend_translations.py:97
+#: site_content/front_translations/ru/frontend_translations.py:111
 msgid "Shuttle from Yeghegnadzor"
 msgstr "Shuttle from Yeghegnadzor"
 
-#: site_content/front_translations/en/frontend_translations.py:95
-#: site_content/front_translations/ru/frontend_translations.py:107
+#: site_content/front_translations/en/frontend_translations.py:98
+#: site_content/front_translations/ru/frontend_translations.py:112
 msgid "Site name"
 msgstr "Shushan GH"
 
-#: site_content/front_translations/en/frontend_translations.py:96
-#: site_content/front_translations/ru/frontend_translations.py:108
+#: site_content/front_translations/en/frontend_translations.py:99
+#: site_content/front_translations/ru/frontend_translations.py:113
 msgid "Some subtitle"
 msgstr "Some subtitle"
 
-#: site_content/front_translations/en/frontend_translations.py:97
-#: site_content/front_translations/ru/frontend_translations.py:109
+#: site_content/front_translations/en/frontend_translations.py:100
+#: site_content/front_translations/ru/frontend_translations.py:114
 msgid "Something went wrong"
 msgstr "Something went wrong"
 
-#: site_content/front_translations/en/frontend_translations.py:98
-#: site_content/front_translations/ru/frontend_translations.py:110
+#: site_content/front_translations/en/frontend_translations.py:101
+#: site_content/front_translations/ru/frontend_translations.py:115
 #, fuzzy
 #| msgid "location link"
 msgid "station location"
 msgstr "location link"
 
-#: site_content/front_translations/en/frontend_translations.py:99
-#: site_content/front_translations/ru/frontend_translations.py:111
+#: site_content/front_translations/en/frontend_translations.py:102
+#: site_content/front_translations/ru/frontend_translations.py:116
 msgid "submitting..."
 msgstr "submitting"
 
-#: site_content/front_translations/en/frontend_translations.py:100
-#: site_content/front_translations/ru/frontend_translations.py:112
+#: site_content/front_translations/en/frontend_translations.py:103
+#: site_content/front_translations/ru/frontend_translations.py:117
 msgid "summary email help-text"
 msgstr "We will send your confirmation details to this email address."
 
-#: site_content/front_translations/en/frontend_translations.py:101
-#: site_content/front_translations/ru/frontend_translations.py:113
+#: site_content/front_translations/en/frontend_translations.py:104
+#: site_content/front_translations/ru/frontend_translations.py:118
 msgid "summary guest name help-text"
 msgstr "Please enter the full name of the main guest."
 
-#: site_content/front_translations/en/frontend_translations.py:102
-#: site_content/front_translations/ru/frontend_translations.py:114
+#: site_content/front_translations/en/frontend_translations.py:105
+#: site_content/front_translations/ru/frontend_translations.py:119
 msgid "There must be at least 1 guest."
 msgstr "There must be at least 1 guest."
 
-#: site_content/front_translations/en/frontend_translations.py:103
-#: site_content/front_translations/ru/frontend_translations.py:115
+#: site_content/front_translations/en/frontend_translations.py:106
+#: site_content/front_translations/ru/frontend_translations.py:120
 msgid "This is a test version of the project"
 msgstr "This is a test version of the project"
 
-#: site_content/front_translations/en/frontend_translations.py:104
-#: site_content/front_translations/ru/frontend_translations.py:116
+#: site_content/front_translations/en/frontend_translations.py:107
+#: site_content/front_translations/ru/frontend_translations.py:121
 msgid "total price"
 msgstr "total price"
 
-#: site_content/front_translations/en/frontend_translations.py:105
-#: site_content/front_translations/ru/frontend_translations.py:117
+#: site_content/front_translations/en/frontend_translations.py:108
+#: site_content/front_translations/ru/frontend_translations.py:122
 msgid "Total price"
 msgstr "Total price"
 
-#: site_content/front_translations/en/frontend_translations.py:106
-#: site_content/front_translations/ru/frontend_translations.py:118
+#: site_content/front_translations/en/frontend_translations.py:109
+#: site_content/front_translations/ru/frontend_translations.py:123
 msgid "Vayots Dzor"
 msgstr "Vayots Dzor"
 
-#: site_content/front_translations/en/frontend_translations.py:107
-#: site_content/front_translations/ru/frontend_translations.py:119
+#: site_content/front_translations/en/frontend_translations.py:110
+#: site_content/front_translations/ru/frontend_translations.py:124
 msgid "We could not verify your request. Please try again later."
 msgstr "We could not verify your request. Please try again later."
 
-#: site_content/front_translations/en/frontend_translations.py:108
-#: site_content/front_translations/ru/frontend_translations.py:120
+#: site_content/front_translations/en/frontend_translations.py:111
+#: site_content/front_translations/ru/frontend_translations.py:125
 msgid "wikipedia"
 msgstr "wikipedia"
 
-#: site_content/front_translations/en/frontend_translations.py:109
-#: site_content/front_translations/ru/frontend_translations.py:121
+#: site_content/front_translations/en/frontend_translations.py:112
+#: site_content/front_translations/ru/frontend_translations.py:126
 msgid "Your booking request"
 msgstr "Your booking request"
 
-#: site_content/front_translations/en/frontend_translations.py:110
-#: site_content/front_translations/ru/frontend_translations.py:122
+#: site_content/front_translations/en/frontend_translations.py:113
+#: site_content/front_translations/ru/frontend_translations.py:127
 msgid "Your booking request has been submitted!"
 msgstr "Your booking request has been submitted!"
 
-#: site_content/front_translations/en/frontend_translations.py:111
-#: site_content/front_translations/ru/frontend_translations.py:123
+#: site_content/front_translations/en/frontend_translations.py:114
+#: site_content/front_translations/ru/frontend_translations.py:128
 msgid "Your session has expired"
 msgstr "Your session has expired"
 
-#: site_content/front_translations/en/frontend_translations.py:112
-#: site_content/front_translations/ru/frontend_translations.py:124
+#: site_content/front_translations/en/frontend_translations.py:115
+#: site_content/front_translations/ru/frontend_translations.py:129
 msgid "Zoom"
 msgstr "Zoom"
 
@@ -905,111 +913,127 @@ msgstr "{{count}} adult"
 msgid "adultsWithCount_many"
 msgstr "{{count}} adult"
 
+#: site_content/front_translations/ru/frontend_translations.py:24
+#, fuzzy
+#| msgid "children"
+msgid "children_few"
+msgstr "child"
+
+#: site_content/front_translations/ru/frontend_translations.py:25
+#, fuzzy
+#| msgid "children"
+msgid "children_many"
+msgstr "child"
+
 #: site_content/front_translations/ru/frontend_translations.py:27
+msgid "children_genetive"
+msgstr "children"
+
+#: site_content/front_translations/ru/frontend_translations.py:30
 msgid "childrenWithCount_few"
 msgstr "{{count}} child"
 
-#: site_content/front_translations/ru/frontend_translations.py:28
+#: site_content/front_translations/ru/frontend_translations.py:31
 msgid "childrenWithCount_many"
 msgstr "{{count}} child"
 
-#: site_content/front_translations/ru/frontend_translations.py:43
+#: site_content/front_translations/ru/frontend_translations.py:46
 msgid "For {{count}} night_few"
 msgstr "For {{count}} night"
 
-#: site_content/front_translations/ru/frontend_translations.py:44
+#: site_content/front_translations/ru/frontend_translations.py:47
 msgid "For {{count}} night_many"
 msgstr "For {{count}} night"
 
-#: site_content/front_translations/ru/frontend_translations.py:54
+#: site_content/front_translations/ru/frontend_translations.py:57
 msgid "km_distance_few"
 msgstr "{{count}} km"
 
-#: site_content/front_translations/ru/frontend_translations.py:55
+#: site_content/front_translations/ru/frontend_translations.py:58
 msgid "km_distance_many"
 msgstr "{{count}} km"
 
-#: site_content/front_translations/ru/frontend_translations.py:72
+#: site_content/front_translations/ru/frontend_translations.py:75
 msgid "Nights_few"
 msgstr "nights"
 
-#: site_content/front_translations/ru/frontend_translations.py:73
+#: site_content/front_translations/ru/frontend_translations.py:76
 msgid "Nights_many"
 msgstr "nights"
 
-#: site_content/front_translations/ru/frontend_translations.py:98
+#: site_content/front_translations/ru/frontend_translations.py:103
 msgid "select-more-rooms-for-n-guests_few"
 msgstr ""
 
-#: site_content/front_translations/ru/frontend_translations.py:99
+#: site_content/front_translations/ru/frontend_translations.py:104
 msgid "select-more-rooms-for-n-guests_many"
 msgstr ""
 
-#: site_content/models.py:23
+#: site_content/models.py:26
 msgid "tag"
 msgstr "tag"
 
-#: site_content/models.py:24
+#: site_content/models.py:27
 msgid "content tag to help udentify what it is for"
 msgstr "content tag to help udentify what it is for"
 
-#: site_content/models.py:27
+#: site_content/models.py:30
 msgid "Content page title"
 msgstr "Content page title"
 
-#: site_content/models.py:30
+#: site_content/models.py:33
 msgid "Content page body"
 msgstr "Content page body"
 
-#: site_content/models.py:35
+#: site_content/models.py:38
 msgid "Content page"
 msgstr "Content page"
 
-#: site_content/models.py:36
+#: site_content/models.py:39
 msgid "Content pages"
 msgstr "Content pages"
 
-#: site_content/models.py:241
+#: site_content/models.py:281
 msgid "name"
 msgstr "name"
 
-#: site_content/models.py:248
+#: site_content/models.py:288
 msgid "distance"
 msgstr "distance"
 
-#: site_content/models.py:253
+#: site_content/models.py:293
 msgid "distance comment"
 msgstr "distance comment"
 
-#: site_content/models.py:255
+#: site_content/models.py:295
 msgid "description"
 msgstr "description"
 
-#: site_content/models.py:257
+#: site_content/models.py:297
 msgid "geolocation link"
 msgstr "geolocation link"
 
-#: site_content/models.py:258
+#: site_content/models.py:298
 msgid "link to a map provider with the location of the place"
 msgstr "link to a map provider with the location of the place"
 
-#: site_content/models.py:261
+#: site_content/models.py:301
 msgid "Information link"
 msgstr "Information link"
 
-#: site_content/models.py:262
+#: site_content/models.py:302
 msgid "Link to an external resources with information about the place"
 msgstr "Link to an external resource with information about the place"
 
-#: site_content/models.py:268
+#: site_content/models.py:308
 msgid "places"
 msgstr "places"
 
-#: site_content/models.py:298
+#: site_content/models.py:338
 msgid "review date"
 msgstr "review date"
 
-#: site_content/models.py:303
+#: site_content/models.py:343
 msgid "review"
 msgstr "review"
 

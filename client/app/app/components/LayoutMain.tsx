@@ -6,22 +6,22 @@ import { ThemeProvider } from "@emotion/react";
 
 import { LocalizationProvider } from "@mui/x-date-pickers/LocalizationProvider";
 import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
-import { datePickerTheme, locales } from "./formComponents/mui.tsx";
+import { datePickerTheme } from "./formComponents/mui.tsx";
 import "dayjs/locale/ru";
+import "dayjs/locale/en-gb";
 import i18n from "root/src/i18n/i18n";
+import { getLocaleVariant } from "~/utils/lang.ts";
 
 export default function LayoutMain() {
+  const localeNav = navigator.language;
+  const localeVariant = getLocaleVariant(i18n.language, localeNav);
   return (
     <div className="min-h-screen text-text-main">
       <ReactErrorBoundary>
         <ThemeProvider theme={datePickerTheme}>
           <LocalizationProvider
-            adapterLocale={i18n.language}
+            adapterLocale={localeVariant}
             dateAdapter={AdapterDayjs}
-            localeText={
-              locales[i18n.language].components.MuiLocalizationProvider
-                .defaultProps.localeText
-            }
           >
             <Header></Header>
             <div className="flex flex-col justify-between min-h-full">

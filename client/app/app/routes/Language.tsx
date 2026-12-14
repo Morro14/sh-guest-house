@@ -1,11 +1,11 @@
 import { Outlet, useLocation, Navigate } from "react-router";
-import { LANGUAGES, DEFAULT_LANGUAGE } from "~/vars";
 import { useRouteError } from "react-router";
 import { useEffect } from "react";
 import { logError } from "~/utils/logging";
 import ErrorFallback from "~/components/ErrorFallback";
 import { getLanguagePathParam } from "~/utils/general";
 import { useTranslation } from "react-i18next";
+import { LANGUAGES } from "~/utils/lang";
 
 export function ErrorBoundary() {
   const error = useRouteError();
@@ -16,6 +16,7 @@ export function ErrorBoundary() {
 }
 export default function Language() {
   const { i18n } = useTranslation();
+  const DEFAULT_LANGUAGE = "en";
   const detectedLang = i18n.language;
   const loc = useLocation();
   const pathname = loc.pathname;

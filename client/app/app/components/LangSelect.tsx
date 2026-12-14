@@ -1,12 +1,11 @@
-import { LANGUAGES } from "~/vars";
 import { useLocation, useParams } from "react-router";
 import { useTranslation } from "react-i18next";
 import langIcon from "src/assets/globe-icon.svg";
+import { LANGUAGES } from "~/utils/lang";
 
 export default function LangSelect() {
   const { i18n } = useTranslation();
   const languageLabels = { en: "en", ru: "ru" };
-  // const nav = useNavigate();
   const params = useParams();
   const loc = useLocation();
   const handleChange = (e) => {

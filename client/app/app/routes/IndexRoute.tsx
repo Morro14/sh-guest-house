@@ -2,14 +2,12 @@ import IndexBookingContextProvider from "~/components/booking/IndexBookingContex
 import type { Route } from "./+types/IndexRoute";
 import { validate } from "~/components/formComponents/validate";
 import { redirect, useNavigation } from "react-router";
-import Index from "./Index";
-import BookingPannel from "~/components/index/BookingPanel";
+import Index from "~/components/index/Index";
 import type { ValidationErrors } from "~/components/formComponents/validate";
 import ErrorFallback from "~/components/ErrorFallback";
 import { logError } from "~/utils/logging";
 import { useRouteError } from "react-router";
 import { useEffect } from "react";
-import BookingPannelMobile from "~/components/index/BookingPanelMobile";
 
 export function ErrorBoundary() {
   const error = useRouteError();
@@ -52,11 +50,11 @@ export default function IndexRoute({ actionData }: Route.ComponentProps) {
   return (
     <div className="flex flex-col min-h-screen min-w-screen text-text-main relative">
       <IndexBookingContextProvider params={{ errors: errors }}>
-        <div
-          className={`sticky top-0 z-31 h-0.5 w-full ${nav.state !== "idle" ? "gradient-line" : "bg-primary"}`}
-        ></div>
-        <BookingPannel></BookingPannel>
-        <BookingPannelMobile></BookingPannelMobile>
+        {/* <div */}
+        {/*   className={`sticky top-0 z-31 h-0.5 w-full ${nav.state !== "idle" ? "gradient-line" : "bg-primary"}`} */}
+        {/* ></div> */}
+        {/* <BookingPannel></BookingPannel> */}
+        {/* <BookingPannelMobile></BookingPannelMobile> */}
         <Index></Index>
       </IndexBookingContextProvider>
     </div>
