@@ -115,6 +115,15 @@ button {
   width: 140px;
 }
 
+.hero-nav button {
+  @apply hover:underline
+}
+
+.hero-form--gradient {
+  background:
+    linear-gradient(270deg, rgba(255, 195, 171, 0.16) 0%, rgba(202, 250, 255, 0.16) 100%);
+}
+
 /* .map-text-shadow { */
 /*   @apply text-shadow-[-2px_-2px_0px_#FFFFFF, 2px_2px_0px_#FFFFFF, -2px_2px_0px_#FFFFFF, 2px_-2px_0px_#FFFFFF] */
 /* } */

@@ -3,35 +3,36 @@ import { Link } from "react-router";
 
 const RATING = 9.8;
 const BOOKING_URL = "https://www.booking.com/hotel/am/shushan-guest-house.html";
+const LOCATION_URL = import.meta.env.VITE_LOCATION_URL;
 
 export default function NavHorizontal() {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   return (
-    <div className="flex 2xl:flex-row flex-col justify-center items-center 2xl:w-full 2xl:gap-5 gap-1 font-serif font-semibold text-lg underline">
+    <div className="hero-nav flex 2xl:flex-row flex-col justify-center items-center 2xl:w-full 2xl:gap-20 gap-1 font-serif text-2xl">
       <button
         onClick={() => {
           const el = document.getElementById("about");
           el.scrollIntoView({ behavior: "smooth" });
         }}
-        className="text-center hover:cursor-pointer"
+        className="hover:cursor-pointer text-right"
       >
-        <span className="px-3 pt-1 ">{t("About")}</span>
+        {t("About")}
       </button>
-      <button
-        onClick={() => {
-          const el = document.getElementById("contacts");
-          el.scrollIntoView({ behavior: "smooth" });
-        }}
-        className="text-center hover:cursor-pointer"
-      >
-        <span className="px-3 pt-1 ">{t("Contact")}</span>
-      </button>
-      <Link
-        to={`/${i18n.language}/booking/change-request-info`}
-        className="text-end hover:cursor-pointer "
-      >
-        <span className=" px-3 pt-1 rounded">{t("Book")}</span>
-      </Link>
+      {/* <button */}
+      {/*   onClick={() => { */}
+      {/*     const el = document.getElementById("contacts"); */}
+      {/*     el.scrollIntoView({ behavior: "smooth" }); */}
+      {/*   }} */}
+      {/*   className="text-center hover:cursor-pointer" */}
+      {/* > */}
+      {/*   <span className="px-3 pt-1 ">{t("Contact")}</span> */}
+      {/* </button> */}
+      {/* <Link */}
+      {/*   to={`/${i18n.language}/booking/change-request-info`} */}
+      {/*   className="text-end hover:cursor-pointer " */}
+      {/* > */}
+      {/*   <span className=" px-3 pt-1 rounded">{t("Book")}</span> */}
+      {/* </Link> */}
       {/* <div className="max-2xl:hidden h-5 w-0.5 bg-gray-warm-light"></div> */}
       <button
         onClick={() => {
@@ -40,20 +41,22 @@ export default function NavHorizontal() {
         }}
         className="text-center hover:cursor-pointer"
       >
-        <span className="px-3 pt-1 ">{t("Points of interest")}</span>
+        {t("Points of interest")}
       </button>
-      {/* <div className="max-2xl:hidden h-5 w-0.5 bg-gray-warm-light"></div> */}
       <Link to={BOOKING_URL} className="flex justify-start gap-3">
         <div className="flex items-center gap-1 ">
           <div className="hover:cursor-pointer text-nowrap ">
             Booking.com {t("reviews")}
           </div>
-          <div className="flex items-center gap-1">
-            <div className="">{star}</div>
-            <div className="font-serif">{RATING}</div>
-          </div>
+          {/* <div className="flex items-center gap-1"> */}
+          {/*   <div className="">{star}</div> */}
+          {/*   <div className="font-serif">{RATING}</div> */}
+          {/* </div> */}
         </div>
       </Link>
+      <a href={LOCATION_URL} className="hover:cursor-pointer text-nowrap ">
+        {t("Location")}
+      </a>
     </div>
   );
 }

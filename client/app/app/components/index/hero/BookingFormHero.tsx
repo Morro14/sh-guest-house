@@ -11,6 +11,7 @@ import {
 import { useIndexBookingContextProvider } from "~/components/booking/IndexBookingContextProvider";
 import { genGuestOptions } from "~/components/formComponents/utils";
 import Button from "~/components/Button";
+import type { ValidationErrors } from "~/components/formComponents/validate";
 
 export default function BookingFormHero() {
   const today = dayjs();
@@ -19,17 +20,19 @@ export default function BookingFormHero() {
   const minDate = today.hour() < 4 ? today.subtract(1, "day") : today;
   const context = useIndexBookingContextProvider();
   const navigation = useNavigation();
-  console.log("guests selected", context.guestsSelect);
-  console.log("nights selected", context.nightsCount);
+
+  const validationErrors = context.errors as ValidationErrors;
+  const validationErrorsMessages = validationErrors
+    ? Object.entries(validationErrors)
+    : [];
+  const validationErrorMessage =
+    validationErrorsMessages.length > 0
+      ? validationErrorsMessages[0][1].message
+      : "";
+
   return (
-    <Form method="post" className="flex flex-col items-center gap-10 ">
-      <div
-        className="flex gap-6 px-10 items-end justify-center rounded-full py-3 hero-form-gradient"
-        style={{
-          background:
-            "linear-gradient(250deg,rgba(255, 195, 171, 0.16) 12%, rgba(202, 250, 255, 0.16) 51%)",
-        }}
-      >
+    <Form method="post" className="flex flex-col items-center gap-2 ">
+      <div className="flex gap-6 px-10 items-end justify-center rounded-full py-3 hero-form--gradient hero-form--gradient-wave">
         <div>
           <ThemeProvider theme={desktopDatePickerTheme}>
             <DatePicker
@@ -137,6 +140,9 @@ export default function BookingFormHero() {
           />
         </div>
       </div>
+      <div className="h-6 text-red-error font-medium">
+        {validationErrorMessage}
+      </div>
       <Button
         containerAttrs={{
           height: "44px",
@@ -148,6 +154,7 @@ export default function BookingFormHero() {
         }}
         state={navigation.state}
         content={t("Check available rooms")}
+        classes=""
       ></Button>
     </Form>
   );
