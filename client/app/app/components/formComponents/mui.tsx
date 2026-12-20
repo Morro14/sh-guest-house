@@ -108,11 +108,11 @@ export const desktopHeroDatePickerSx = {
   },
   "& .MuiPickersInputBase-root": {
     width: "142px",
-    fontSize: "20px",
     paddingTop: "0px",
     marginBottom: "1px",
     border: "",
     height: "32px",
+    fontFamily: `"Source Sans 3"`,
   },
   "& .MuiPickersInputBase-sectionContent": {
     fontFamily: `"Source Sans 3"`,
@@ -131,7 +131,6 @@ export const desktopHeroDatePickerSx = {
   },
   "& .MuiFormLabel-root": {
     transform: "translate(0, -1.5px) scale(1)",
-    fontSize: "14px",
     color: "var(--color-gray-warm-mid)",
     letterSpacing: "0",
     marginBottom: "2px",

@@ -115,6 +115,31 @@ button {
   width: 140px;
 }
 
+@media(width>768px) {
+  .MuiPickersInputBase-root {
+    font-size: 20px !important;
+  }
+}
+
+@media(width<=768px) {
+  .MuiPickersInputBase-root {
+    font-size: 18px !important;
+  }
+}
+
+@media(width>768px) {
+  .MuiInputLabel-root {
+    font-size: 14px !important;
+  }
+}
+
+@media(width<=768px) {
+  .MuiInputLabel-root {
+    font-size: 14px !important;
+  }
+}
+
+
 .hero-nav button {
   @apply hover:underline
 }
@@ -122,6 +147,10 @@ button {
 .hero-form--gradient {
   background:
     linear-gradient(270deg, rgba(255, 195, 171, 0.16) 0%, rgba(202, 250, 255, 0.16) 100%);
+}
+
+.hero-from--btn {
+  @apply hover:bg-apricot-light transition-colors duration-100
 }
 
 /* .map-text-shadow { */

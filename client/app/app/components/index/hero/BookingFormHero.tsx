@@ -32,7 +32,7 @@ export default function BookingFormHero() {
 
   return (
     <Form method="post" className="flex flex-col items-center gap-2 ">
-      <div className="flex gap-6 px-10 items-end justify-center rounded-full py-3 hero-form--gradient hero-form--gradient-wave">
+      <div className="flex md:flex-row flex-col md:gap-6 gap-3 px-10  md:items-end items-center justify-center md:rounded-full rounded-2xl md:py-3 py-6 hero-form--gradient hero-form--gradient-wave">
         <div>
           <ThemeProvider theme={desktopDatePickerTheme}>
             <DatePicker
@@ -65,7 +65,7 @@ export default function BookingFormHero() {
             value={date.format().slice(0, 10)}
           />
         </div>
-        <div className="h-11 w-px bg-primary"></div>
+        <div className="md:h-11 h-px md:w-px w-full bg-primary"></div>
 
         <fieldset className=" font-sans w-35">
           <legend className="hidden text-gray-warm-mid text-sm">
@@ -82,7 +82,7 @@ export default function BookingFormHero() {
               <select
                 id="select-adults"
                 defaultValue={2}
-                className="text-xl h-8"
+                className="md:text-xl text-lg h-8"
                 name="adults"
                 onChange={(e) =>
                   context.setGuestsSelect({
@@ -104,7 +104,7 @@ export default function BookingFormHero() {
               <select
                 id="select-children"
                 defaultValue={0}
-                className="text-xl h-8"
+                className="md:text-xl text-lg h-8"
                 name="children"
                 onChange={(e) =>
                   context.setGuestsSelect({
@@ -119,7 +119,7 @@ export default function BookingFormHero() {
           </div>
         </fieldset>
 
-        <div className="h-11 w-px bg-primary"></div>
+        <div className="md:h-11 h-px md:w-px w-full bg-primary"></div>
         <div className="flex flex-col justify-end font-sans w-35">
           <label
             htmlFor="nights-input"
@@ -128,7 +128,7 @@ export default function BookingFormHero() {
             {t("Nights", { count: context.nightsCount })}
           </label>
           <input
-            className="w-12 h-8 text-xl"
+            className="w-12 h-8 md:text-xl text-lg"
             min={1}
             max={30}
             name="nights"
@@ -154,7 +154,7 @@ export default function BookingFormHero() {
         }}
         state={navigation.state}
         content={t("Check available rooms")}
-        classes=""
+        classes="hero-from--btn"
       ></Button>
     </Form>
   );

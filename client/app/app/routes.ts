@@ -20,5 +20,6 @@ export default [
       ]),
     ]),
     route("map", "routes/Map.tsx"),
+    route("dashboard", "routes/Dashboard.tsx"),
   ]),
 ] satisfies RouteConfig;
