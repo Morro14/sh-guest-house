@@ -34,9 +34,17 @@ class ReservationAdmin(admin.ModelAdmin):
         "nights",
         "message",
         "created_at",
+        "guests",
     ]
-    list_display = ["status", "created_at", "check_in", "check_out"]
-    readonly_fields = ["created_at"]
+
+    @admin.display(description="guests in reservation")
+    def guests(self, obj):
+        if obj is None:
+            return "-"
+        return f"adults: {obj.get_guests()["adults"]}; children: {obj.get_guests()["children"]}"
+
+    list_display = ["status", "created_at", "check_in", "check_out", "guests"]
+    readonly_fields = ["created_at", "guests"]
 
     def get_urls(self):
 
