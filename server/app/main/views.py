@@ -137,12 +137,7 @@ class BookingRequestSummaryView(APIView):
         reservation_price_total = get_reservation_price_total(
             rooms, rooms_guests, int(booking_request_info["nights"])
         )
-
-        serializer = RoomSerializer(data=rooms, many=True)
-        serializer.is_valid()
-
-        if not serializer.is_valid():
-            return Response(exception=True, status=400)
+        serializer = RoomSerializer(rooms, many=True)
         response = Response()
         response.data = {
             "request_info": booking_request_info,
