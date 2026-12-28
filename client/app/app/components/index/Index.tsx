@@ -9,16 +9,18 @@ import CarouselGrid from "~/components/carousel/CarouselGrid";
 import CarouselGridContextProvider from "~/components/carousel/CarouselGridContext";
 import Map from "~/components/index/map/Map";
 import MapContextProvider from "~/components/index/map/MapContextProvider";
-import NavHorizontal from "~/components/index/NavHorizontal";
 import CarouselReviews from "~/components/carousel/CarouselReviews";
 import eternity from "src/assets/eternity-main.png";
 import MapNav from "~/components/index/map/MapNav";
 import OpenMap from "~/components/index/map/OpenMap";
 import { MAP_OPTIONS } from "~/components/index/map/utils";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router";
 import Hero from "~/components/index/Hero";
 import { useNavigation } from "react-router";
+import BookingPanel from "./BookingPanel";
+import IndexNavFloating from "./IndexNavFloating";
+import IndexNav from "./IndexNav";
 
 export default function Index() {
   const { t, i18n } = useTranslation();
@@ -39,24 +41,58 @@ export default function Index() {
     }
   }, [URLSearchParams]);
   const nav = useNavigation();
+  const [isOffScreenTop, setIsOffScreenTop] = useState(false);
+  const headerIntersectionObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          setIsOffScreenTop(false);
+        } else {
+          if (entry.boundingClientRect.top < 0) {
+            setIsOffScreenTop(true);
+          } else {
+            setIsOffScreenTop(false);
+          }
+        }
+      });
+    },
+  );
+
+  useEffect(() => {
+    const bookingPanel = document.getElementById(
+      "index-booking-panel-container",
+    );
+    headerIntersectionObserver.observe(bookingPanel);
+  }, []);
+
   return (
     <div className="flex grow flex-col items-stretch text-text-main bg-bg min-h-screen">
       <div className="flex flex-col items-center md:gap-8 gap-6">
         <Hero></Hero>
-        <div className="flex flex-col gap-5">
-          <div
-            className={`h-0.5 w-screen ${nav.state !== "idle" ? "gradient-line" : "bg-primary"}`}
-          ></div>
-          <NavHorizontal></NavHorizontal>
-        </div>
-        <NavContextProvider>
-          <CarouselGridContextProvider>
-            <CarouselGrid name="index"></CarouselGrid>
-          </CarouselGridContextProvider>
-        </NavContextProvider>
-        <CarouselReviews></CarouselReviews>
+        <div
+          className={`h-0.5 w-screen ${nav.state !== "idle" ? "gradient-line" : "bg-primary"}`}
+        ></div>
       </div>
-      <div className="flex flex-col items-center gap-15">
+      <div
+        className="flex flex-col items-center gap-15"
+        id="index-main-container"
+      >
+        {/* floating nav and booking panel */}
+        <div className="mt-5 relative w-full">
+          <div id="index-booking-panel-container" className=""></div>
+          <IndexNav></IndexNav>
+          <IndexNavFloating isOffScreenTop={isOffScreenTop}></IndexNavFloating>
+          <BookingPanel isOffScreenTop={isOffScreenTop}></BookingPanel>
+        </div>
+
+        <div className="mt-10">
+          <NavContextProvider>
+            <CarouselGridContextProvider>
+              <CarouselGrid name="index"></CarouselGrid>
+            </CarouselGridContextProvider>
+          </NavContextProvider>
+        </div>
+        <CarouselReviews></CarouselReviews>
         <div className="index-container-1 relative flex flex-col items-center gap-8">
           <div className="mt-8 w-full space-y-3">{/* {line} */}</div>
           <div className="w-8 h-8 md:mt-4 md:mb-2">

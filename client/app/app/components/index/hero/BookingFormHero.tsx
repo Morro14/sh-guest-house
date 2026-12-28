@@ -5,8 +5,8 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Form, useNavigation } from "react-router";
 import {
-  desktopDatePickerTheme,
   desktopHeroDatePickerSx,
+  heroDesktopDatePickerTheme,
 } from "~/components/formComponents/mui";
 import { useIndexBookingContextProvider } from "~/components/booking/IndexBookingContextProvider";
 import { genGuestOptions } from "~/components/formComponents/utils";
@@ -34,7 +34,7 @@ export default function BookingFormHero() {
     <Form method="post" className="flex flex-col items-center gap-2 ">
       <div className="flex md:flex-row flex-col md:gap-6 gap-3 px-10  md:items-end items-center justify-center md:rounded-full rounded-2xl md:py-3 py-6 hero-form--gradient hero-form--gradient-wave">
         <div>
-          <ThemeProvider theme={desktopDatePickerTheme}>
+          <ThemeProvider theme={heroDesktopDatePickerTheme}>
             <DatePicker
               maxDate={today.set("year", today.get("year") + 1)}
               defaultValue={today}
@@ -49,9 +49,6 @@ export default function BookingFormHero() {
                   variant: "standard",
                   size: "small",
                   endAdornment: false,
-                  // slotProps: {
-                  //   disableUnderline: true,
-                  // },
                   sx: desktopHeroDatePickerSx,
                 },
               }}

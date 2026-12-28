@@ -1,14 +1,14 @@
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router";
 
-const RATING = 9.8;
 const BOOKING_URL = "https://www.booking.com/hotel/am/shushan-guest-house.html";
 const LOCATION_URL = import.meta.env.VITE_LOCATION_URL;
-
-export default function NavHorizontal() {
+export default function IndexNav() {
   const { t } = useTranslation();
   return (
-    <div className="hero-nav flex 2xl:flex-row flex-col justify-center items-center 2xl:w-full 2xl:gap-20 gap-1 font-serif text-2xl">
+    <div
+      className={`hero-nav md:hidden flex text-2xl flex-col justify-center items-center gap-1 font-serif`}
+    >
       <button
         onClick={() => {
           const el = document.getElementById("about");
@@ -60,18 +60,3 @@ export default function NavHorizontal() {
     </div>
   );
 }
-
-const star = (
-  <svg
-    width="22"
-    height="21"
-    viewBox="0 0 26 25"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <path
-      d="M12.8394 0L15.8703 9.32827H25.6786L17.7435 15.0935L20.7745 24.4217L12.8394 18.6565L4.90425 24.4217L7.93519 15.0935L9.25064e-05 9.32827H9.80842L12.8394 0Z"
-      fill="#FB966E"
-    />
-  </svg>
-);

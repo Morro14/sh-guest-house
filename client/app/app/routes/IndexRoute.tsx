@@ -8,6 +8,7 @@ import ErrorFallback from "~/components/ErrorFallback";
 import { logError } from "~/utils/logging";
 import { useRouteError } from "react-router";
 import { useEffect } from "react";
+import BookingPannelMobile from "~/components/index/BookingPanelMobile";
 
 export function ErrorBoundary() {
   const error = useRouteError();
@@ -50,7 +51,7 @@ export default function IndexRoute({ actionData }: Route.ComponentProps) {
     <div className="flex flex-col min-h-screen min-w-screen text-text-main relative">
       <IndexBookingContextProvider params={{ errors: errors }}>
         {/* <BookingPannel></BookingPannel> */}
-        {/* <BookingPannelMobile></BookingPannelMobile> */}
+        <BookingPannelMobile></BookingPannelMobile>
         <Index></Index>
       </IndexBookingContextProvider>
     </div>

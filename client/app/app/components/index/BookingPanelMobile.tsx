@@ -2,10 +2,8 @@ import { Form, useNavigation } from "react-router";
 import SelectGuestsMobile from "~/components/formComponents/SelectGuestsMobile";
 import { useTranslation } from "react-i18next";
 import { useRef, useState } from "react";
-import { DatePicker } from "@mui/x-date-pickers/DatePicker";
 import dayjs from "dayjs";
 import Spinner from "../status/Spinner";
-import { desktopDatePickerSx } from "../formComponents/mui";
 
 export default function BookingPannelMobile() {
   const { t } = useTranslation();
@@ -17,7 +15,7 @@ export default function BookingPannelMobile() {
   let modalShow = false;
   const dialogRef = useRef<null | HTMLDialogElement>(null);
   return (
-    <div className="group xl:hidden fixed bottom-0 z-30 w-full">
+    <div className="group lg:hidden fixed bottom-0 z-130 w-full">
       <dialog
         aria-disabled={modalShow ? "false" : "true"}
         className={`starting:opacity-0 opacity-100 transition-opacity duration-100 backdrop:bottom-10`}

@@ -109,35 +109,35 @@ button {
   @apply hover:cursor-pointer;
 }
 
-.MuiFormControl-root {
-  height: 52px;
-  justify-content: end;
-  width: 140px;
-}
+/* .MuiFormControl-root { */
+/*   height: 52px; */
+/*   justify-content: end; */
+/*   width: 140px; */
+/* } */
 
-@media(width>768px) {
-  .MuiPickersInputBase-root {
-    font-size: 20px !important;
-  }
-}
-
-@media(width<=768px) {
-  .MuiPickersInputBase-root {
-    font-size: 18px !important;
-  }
-}
-
-@media(width>768px) {
-  .MuiInputLabel-root {
-    font-size: 14px !important;
-  }
-}
-
-@media(width<=768px) {
-  .MuiInputLabel-root {
-    font-size: 14px !important;
-  }
-}
+/* @media(width>768px) { */
+/*   .MuiPickersInputBase-root { */
+/*     font-size: 20px !important; */
+/*   } */
+/* } */
+/**/
+/* @media(width<=768px) { */
+/*   .MuiPickersInputBase-root { */
+/*     font-size: 18px !important; */
+/*   } */
+/* } */
+/**/
+/* @media(width>768px) { */
+/*   .MuiInputLabel-root { */
+/*     font-size: 14px !important; */
+/*   } */
+/* } */
+/**/
+/* @media(width<=768px) { */
+/*   .MuiInputLabel-root { */
+/*     font-size: 14px !important; */
+/*   } */
+/* } */
 
 
 .hero-nav button {

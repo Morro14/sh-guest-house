@@ -6,12 +6,19 @@ import dayjs from "dayjs";
 import { useState } from "react";
 import { DatePicker } from "@mui/x-date-pickers/DatePicker";
 import { ThemeProvider } from "@mui/material";
-import { desktopDatePickerTheme } from "../formComponents/mui.tsx";
+import {
+  desktopDatePickerTheme,
+  heroDesktopDatePickerTheme,
+} from "../formComponents/mui.tsx";
 import { desktopDatePickerSx } from "../formComponents/mui.tsx";
 import BookingPanelButton from "./BookingPanelButton.tsx";
 import { genGuestOptions } from "~/components/formComponents/utils.tsx";
 
-export default function BookingPanel() {
+export default function BookingPanel({
+  isOffScreenTop,
+}: {
+  isOffScreenTop: boolean;
+}) {
   /* sticky panel on index page containing booking form */
   const today = dayjs();
   const minDate = today.hour() < 4 ? today.subtract(1, "day") : today;
@@ -20,8 +27,13 @@ export default function BookingPanel() {
   const context = useIndexBookingContextProvider();
   const navigation = useNavigation();
   return (
-    <div className="xl:flex sticky hidden top-0 bottom-0 z-30 w-full h-12 justify-center bg-[#ffffff99] backdrop-blur-xl drop-shadow">
-      <div className={`size-full absolute bg-bg drop-shadow opacity-70`}></div>
+    <div
+      className={`${isOffScreenTop ? "fixed lg:flex hidden" : "hidden"} top-8 bottom-0 z-30 w-full h-[52px] justify-center items-center `}
+      id="index-booking-panel"
+    >
+      <div
+        className={`size-full absolute bg-[#ffffffdc] backdrop-blur-xl `}
+      ></div>
       <div className="flex justify-center items-center size-full font-source-sans border-x border-accent-lighter">
         <Form
           method="post"
@@ -30,38 +42,36 @@ export default function BookingPanel() {
           <div className="flex items-center text-nowrap text-ellipsis">
             {t("create_reservation")}
           </div>
-          <div className="flex gap-7">
-            <div className="">
-              <ThemeProvider theme={desktopDatePickerTheme}>
-                <DatePicker
-                  maxDate={today.set("year", today.get("year") + 1)}
-                  defaultValue={today}
-                  value={date}
-                  onChange={(date) => setDate(date)}
-                  minDate={minDate}
-                  slotProps={{
-                    textField: {
-                      "aria-label": "date",
-                      fullWidth: false,
-                      variant: "standard",
-                      size: "small",
-                      endAdornment: false,
-                      // slotProps: {
-                      //   disableUnderline: true,
-                      // },
-                      sx: desktopDatePickerSx,
-                    },
-                  }}
-                ></DatePicker>
-              </ThemeProvider>
-              <input
-                name="date"
-                readOnly
-                className="hidden"
-                id="checkin-date-input"
-                value={date.format().slice(0, 10)}
-              />
-            </div>
+          <div className="flex items-center gap-7">
+            <ThemeProvider theme={heroDesktopDatePickerTheme}>
+              <DatePicker
+                maxDate={today.set("year", today.get("year") + 1)}
+                defaultValue={today}
+                value={date}
+                onChange={(date) => setDate(date)}
+                minDate={minDate}
+                slotProps={{
+                  textField: {
+                    "aria-label": "date",
+                    fullWidth: false,
+                    variant: "standard",
+                    size: "small",
+                    endAdornment: false,
+                    // slotProps: {
+                    //   disableUnderline: true,
+                    // },
+                    sx: desktopDatePickerSx,
+                  },
+                }}
+              ></DatePicker>
+            </ThemeProvider>
+            <input
+              name="date"
+              readOnly
+              className="hidden"
+              id="checkin-date-input"
+              value={date.format().slice(0, 10)}
+            />
 
             <fieldset className="">
               <legend className="hidden text-gray-warm-mid text-sm">
