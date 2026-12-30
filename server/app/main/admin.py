@@ -36,6 +36,7 @@ class ReservationAdmin(admin.ModelAdmin):
         "created_at",
         "guests",
     ]
+    list_filter = ["status"]
 
     @admin.display(description="guests in reservation")
     def guests(self, obj):

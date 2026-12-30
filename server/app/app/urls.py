@@ -28,6 +28,7 @@ from site_content.views import FrontendView
 # admin.site.__class__ = AdminSiteOTPRequired
 urlpatterns = [
     path("admin/", admin.site.urls),
+    path("i18n/", include("django.conf.urls.i18n")),
     path("api/booking/", include("main.urls")),
     path("api-demo/", include("demo.urls")),
     path("api/content/", include("site_content.urls")),
